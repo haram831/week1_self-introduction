@@ -34,11 +34,21 @@ function checkAnswer(choice, answer, likeBtn, dislikeBtn, result) {
 
   if (choice === answer) {
     result.textContent = "정답!";
-    if (choice === 'like') likeBtn.classList.add('likeClicked');
-    else dislikeBtn.classList.add('dislikeClicked');
+    if (choice === 'like') {
+      likeBtn.classList.add('likeClicked');
+      dislikeBtn.classList.remove('dislikeClicked');
+    } else {
+      dislikeBtn.classList.add('dislikeClicked');
+      likeBtn.classList.remove('likeClicked');
+    }
   } else {
     result.textContent = "오답!";
-    if (choice === 'like') likeBtn.classList.add('likeClicked');
-    else dislikeBtn.classList.add('dislikeClicked');
+    if (choice === 'like') {
+      likeBtn.classList.add('likeClicked');
+      dislikeBtn.classList.remove('dislikeClicked');
+    } else {
+      dislikeBtn.classList.add('dislikeClicked');
+      likeBtn.classList.remove('likeClicked');
+    }
   }
 }
