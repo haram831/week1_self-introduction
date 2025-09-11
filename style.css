@@ -41,6 +41,23 @@ html, body {
 }
 
 
+/*Main Section Styles*/
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  margin: auto;
+  width: 100%;
+  height: 800px;
+  text-align: center;
+  padding-bottom: 20%;
+}
+
+.main h1 {
+  font-size: 100px;
+}
+
 /*Food Section Styles*/
 
 .food-grid {
@@ -83,6 +100,10 @@ button.dislike { background: hsl(0, 69%, 81%); }
 button.likeClicked { background: rgb(13, 210, 13); color: white; }
 
 button.dislikeClicked { background: rgb(251, 52, 52); color: white; }
+
+.result {
+  font-size: 18px;
+}
 
 /*MBTI Section Styles*/
 
@@ -137,6 +158,10 @@ button.dislikeClicked { background: rgb(251, 52, 52); color: white; }
 
 
 /*Hobby Section Styles*/
+.title {
+  width: 90%;
+  margin: 30px auto;
+}
 .hobbyTitle {
   margin: auto;
   width: 80%;
@@ -145,6 +170,7 @@ button.dislikeClicked { background: rgb(251, 52, 52); color: white; }
 }
 .hobbyArticle {
   margin: auto;
+  margin-bottom: 30px;
   margin-top: 30px;
   display: flex;
   flex-direction: column;
@@ -198,4 +224,9 @@ button.dislikeClicked { background: rgb(251, 52, 52); color: white; }
 }
 .alignImg.knittingVScrochet {
   border-color: rgb(199, 168, 128);
+}
+
+.alignImg.activity {
+  border-color: hwb(204 51% 10%);
+  aspect-ratio: 3/4;
 }
