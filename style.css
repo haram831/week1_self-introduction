@@ -230,3 +230,43 @@ button.dislikeClicked { background: rgb(251, 52, 52); color: white; }
   border-color: hwb(204 51% 10%);
   aspect-ratio: 3/4;
 }
+
+/*Guestbook Section Styles*/
+.guestList {
+  min-height: 700px;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.guestItem {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+  padding: 10px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 30%;
+  height: 300px;
+  overflow-y: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.guestName {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.guestText {
+  font-size: 18px;
+  color: #555;
+}
+
+.guestContent {
+  width: 90%;
+  margin: 30px auto;
+}
