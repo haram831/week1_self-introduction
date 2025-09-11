@@ -6,7 +6,7 @@ html, body {
 .topnav {
   position : sticky;
   top: 0;
-  background-color: hsl(292, 81%, 53%);
+  background-color: hsl(291, 41%, 65%);
   overflow: hidden;
   height: 10%;
   display: flex;
@@ -33,7 +33,7 @@ html, body {
 .footer {
   text-align: center;
   padding: 3px;
-  background-color: hsl(292, 81%, 53%);
+  background-color: hsl(291, 41%, 65%);
   color: white;
   position: relative;
   bottom: 0;
@@ -125,7 +125,7 @@ button.dislikeClicked { background: rgb(251, 52, 52); color: white; }
   color: white;
 }
 
-.result {
+.mbtiResult {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -133,4 +133,69 @@ button.dislikeClicked { background: rgb(251, 52, 52); color: white; }
   font-size: 30px;
   font-weight: bold;
   pointer-events: none;
+}
+
+
+/*Hobby Section Styles*/
+.hobbyTitle {
+  margin: auto;
+  width: 80%;
+  padding: 40px 10px 10px 10px;
+  text-align: start;
+}
+.hobbyArticle {
+  margin: auto;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  gap: 20px;
+  padding: 20px;
+  border: none;
+  border-radius: 2%;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+.hobbyArticle p {
+  text-align: justify;
+  line-height: 1.6;
+  font-size: 18px;
+}
+.contentBlock1 {
+  width: 80%;
+  margin: auto;
+  padding: 10px;
+  border: none;
+}
+.contentBlock2 {
+  width: 80%;
+  margin: auto;
+  padding: 10px;
+  border: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+.img-container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+.alignImg {
+  width: 25%;
+  margin: 10px;
+  border: 5px solid hwb(0 49% 51%);
+  border-radius: 8px;
+}
+.alignImg.gloves {
+  border-color: hwb(147 50% 29%);
+}
+.alignImg.knittingVScrochet {
+  border-color: rgb(199, 168, 128);
 }
