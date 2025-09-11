@@ -13,9 +13,8 @@ window.addEventListener("DOMContentLoaded", includeHTML);
 
 document.querySelectorAll('.mbti-buttons').forEach(mbti => {
   const answer = mbti.dataset.answer;
-  const result = mbti.querySelector('.result');
+  const result = mbti.querySelector('.mbtiResult');
 
-  // 각 섹션 안의 모든 버튼에 이벤트 등록
   mbti.querySelectorAll('.mbti-button').forEach(button => {
     button.addEventListener('click', () => {
       checkAnswer(button.textContent, answer, button, result);
@@ -27,8 +26,8 @@ document.querySelectorAll('.mbti-buttons').forEach(mbti => {
 function checkAnswer(choice, answer, button, result) {
   button.classList.add('clicked');
   if (choice == answer) {
-    result.textContent = answer;   // 정답이면 표시
+    result.textContent = answer;
   } else {
-    button.classList.remove('clicked'); // 틀리면 다시 원상복구
+    button.classList.remove('clicked');
   }
 }
